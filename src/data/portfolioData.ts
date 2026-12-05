@@ -196,7 +196,10 @@ export const SKILLS: Skill[] = [
   { name: 'OAuth 2.0', category: 'exploring', level: 4 },
   { name: 'GraphQL', category: 'exploring', level: 3 },
   { name: 'Kubernetes', category: 'exploring', level: 3 },
-  { name: 'Google Cloud Platform (GCP)', category: 'exploring', level: 3 }
+  { name: 'Google Cloud Platform (GCP)', category: 'exploring', level: 3 },
+  { name: 'GenAI', category: 'exploring', level: 4 },
+  { name: 'LLM API Integration', category: 'exploring', level: 4 },
+  { name: 'RAG', category: 'exploring', level: 4 }
 ];
 
 export const EDUCATION: Education[] = [
@@ -204,7 +207,7 @@ export const EDUCATION: Education[] = [
     degree: 'BTech in Mechanical Engineering',
     institution: 'Centurion University of Technology and Management',
     location: 'Bhubaneswar, Odisha',
-    period: '2018 - 2022', // Standard 4 year path corresponding to graduation in 2022
+    period: '2014-2018',
     grade: 'CGPA: 8.37'
   }
 ];

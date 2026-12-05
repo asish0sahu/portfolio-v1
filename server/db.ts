@@ -82,6 +82,27 @@ async function seedMongoIfEmpty(): Promise<void> {
   if (inqCount === 0) {
     await InquiryModel.insertMany(SEED_INQUIRIES);
   }
+
+  const education = SEED_EDUCATION[0];
+  if (education) {
+    await EducationModel.updateOne(
+      { institution: education.institution },
+      { $set: { period: education.period } }
+    );
+  }
+
+  const addedSkills = SEED_SKILLS.filter((skill) =>
+    ['GenAI', 'LLM API Integration', 'RAG'].includes(skill.name)
+  );
+  await Promise.all(
+    addedSkills.map((skill) =>
+      SkillModel.updateOne(
+        { name: skill.name },
+        { $setOnInsert: { ...skill, order: SEED_SKILLS.indexOf(skill) } },
+        { upsert: true }
+      )
+    )
+  );
 }
 
 export async function connectDatabase(): Promise<boolean> {
