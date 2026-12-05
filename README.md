@@ -2,7 +2,7 @@
 
 Welcome to my personal portfolio repository! This web application showcases my projects, technical expertise, and experience building scalable, production-grade web applications across healthcare, e-commerce, and logistics domains—alongside AI-powered developer tools.
 
-🔗 **Live Demo:** : https://portfolio-v1-seven-omega.vercel.app/
+🔗 **Live Demo:** : https://portfolio-v1-01-kappa.vercel.app/
 
 ---
 
